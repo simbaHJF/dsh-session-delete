@@ -4,19 +4,15 @@ Adds **Delete session** to the sidebar Session menu, beside **Archive session**.
 
 ## Install
 
-```sh
-dsh plugin --profile web add @simba/dsh-session-delete
-```
-
-Alternatively, open **Plugins → Add plugin** and enter `@simba/dsh-session-delete`. Restart DSH, or toggle the plugin off and on, when the running process does not reload it. Requires DSH `^0.2.3-alpha.3` and a Web profile using the JSONL session-persistence backend.
-
-The package ships plain ESM with no build step, so it can also be installed directly from the repository when it is not on npm:
+The npm package is not published yet, so install from the repository for now:
 
 ```sh
 dsh plugin --profile web add github:simbaHJF/dsh-session-delete
 ```
 
-Pin the install to a commit with `github:simbaHJF/dsh-session-delete#<full-sha>`. A local tarball works too: `npm pack`, then `dsh plugin --profile web add ./simba-dsh-session-delete-0.1.0.tgz`.
+Once `@simba/dsh-session-delete` is published, `dsh plugin --profile web add @simba/dsh-session-delete` works the same way. Restart DSH, or toggle the plugin off and on, when the running process does not reload it. Requires DSH `^0.2.3-alpha.3` and a Web profile using the JSONL session-persistence backend.
+
+The package ships plain ESM with no build step, so Git installation needs no build-script approval. Pin the install to a commit with `github:simbaHJF/dsh-session-delete#<full-sha>`. A local tarball works too: `npm pack`, then `dsh plugin --profile web add ./simba-dsh-session-delete-0.1.0.tgz`.
 
 ## What it deletes
 
