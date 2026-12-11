@@ -1,0 +1,60 @@
+{
+  "name": "@simba/dsh-session-delete",
+  "version": "0.1.0",
+  "description": "Permanently deletes one session and its local files from the DSH Web sidebar instead of archiving it.",
+  "license": "MIT",
+  "author": "simbaHJF",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.2.3-alpha.3"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "plugin",
+    "session"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simbaHJF/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/simbaHJF/dsh-session-delete#readme",
+  "bugs": {
+    "url": "https://github.com/simbaHJF/dsh-session-delete/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-api-session-controller"
+      ]
+    }
+  }
+}

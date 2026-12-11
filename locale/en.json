@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds Delete session to the sidebar Session menu. After confirmation it permanently deletes that session's stored log and local derived records instead of archiving them; the deletion cannot be undone. A session still open in the DSH Host cannot be deleted until the Host restarts. Attachments shared with other sessions are kept."
+  }
+}
