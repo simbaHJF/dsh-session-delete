@@ -10,9 +10,9 @@ The npm package is not published yet, so install from the repository for now:
 dsh plugin --profile web add github:simbaHJF/dsh-session-delete
 ```
 
-Once `@simba/dsh-session-delete` is published, `dsh plugin --profile web add @simba/dsh-session-delete` works the same way. Restart DSH, or toggle the plugin off and on, when the running process does not reload it. Requires DSH `^0.2.3-alpha.3` and a Web profile using the JSONL session-persistence backend.
+Once `@simbaHJF/dsh-session-delete` is published, `dsh plugin --profile web add @simbaHJF/dsh-session-delete` works the same way. Restart DSH, or toggle the plugin off and on, when the running process does not reload it. Requires DSH `^0.2.3-alpha.3` and a Web profile using the JSONL session-persistence backend.
 
-The package ships plain ESM with no build step, so Git installation needs no build-script approval. Pin the install to a commit with `github:simbaHJF/dsh-session-delete#<full-sha>`. A local tarball works too: `npm pack`, then `dsh plugin --profile web add ./simba-dsh-session-delete-0.1.0.tgz`.
+The package ships plain ESM with no build step, so Git installation needs no build-script approval. Pin the install to a commit with `github:simbaHJF/dsh-session-delete#<full-sha>`. A local tarball works too: `npm pack`, then `dsh plugin --profile web add ./simbaHJF-dsh-session-delete-0.1.0.tgz`.
 
 ## What it deletes
 

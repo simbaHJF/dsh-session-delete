@@ -10,9 +10,9 @@
 dsh plugin --profile web add github:simbaHJF/dsh-session-delete
 ```
 
-等 `@simba/dsh-session-delete` 发布到 npm 后，`dsh plugin --profile web add @simba/dsh-session-delete` 也可以。如果当前进程没有自动重载，请重启 DSH，或在插件页把插件关闭再开启。需要 DSH `^0.2.3-alpha.3`，且 Web profile 使用 JSONL 会话存储后端。
+等 `@simbaHJF/dsh-session-delete` 发布到 npm 后，`dsh plugin --profile web add @simbaHJF/dsh-session-delete` 也可以。如果当前进程没有自动重载，请重启 DSH，或在插件页把插件关闭再开启。需要 DSH `^0.2.3-alpha.3`，且 Web profile 使用 JSONL 会话存储后端。
 
-这个包是纯 ESM、没有构建步骤，所以 Git 安装不需要额外批准构建脚本。要固定到某个提交，用 `github:simbaHJF/dsh-session-delete#<完整 sha>`。也可以本地打包：`npm pack` 后执行 `dsh plugin --profile web add ./simba-dsh-session-delete-0.1.0.tgz`。
+这个包是纯 ESM、没有构建步骤，所以 Git 安装不需要额外批准构建脚本。要固定到某个提交，用 `github:simbaHJF/dsh-session-delete#<完整 sha>`。也可以本地打包：`npm pack` 后执行 `dsh plugin --profile web add ./simbaHJF-dsh-session-delete-0.1.0.tgz`。
 
 ## 删除范围
 

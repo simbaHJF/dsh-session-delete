@@ -1,5 +1,5 @@
 {
-  "name": "@simba/dsh-session-delete",
+  "name": "@simbaHJF/dsh-session-delete",
   "version": "0.1.0",
   "description": "Permanently deletes one session and its local files from the DSH Web sidebar instead of archiving it.",
   "license": "MIT",

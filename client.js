@@ -4,7 +4,7 @@
  * authenticated request that performs the deletion on the Host.
  */
 window.__ModuleLoader__.load({
-  id: '@simba/dsh-session-delete',
+  id: '@simbaHJF/dsh-session-delete',
   factory(require) {
     const React = require('react')
     const { createPortal } = require('react-dom')
